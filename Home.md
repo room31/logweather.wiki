@@ -102,6 +102,7 @@ Features:
 Infrastructure:
 
 - переехать на Linux;
+- прикрутить process manager;
 - прикрутить ngingx и https;
 - упаковать проект в Docker - контейнер.
 
